@@ -1,0 +1,41 @@
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8fafc;
+  border-radius: 14px;
+  padding: 16px 18px;
+}
+
+.history-item h3 {
+  font-size: 18px;
+  color: #312e81;
+}
+
+.history-item p {
+  color: #6b7280;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.history-score {
+  background: #eef2ff;
+  color: #4338ca;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+@media (max-width: 700px) {
+  .history-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
